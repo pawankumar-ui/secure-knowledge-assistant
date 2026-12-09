@@ -1,0 +1,13 @@
+services:
+  assistant:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # Local demo keys only. They grant access to the sample documents in this
+      # project and should be replaced before any real deployment.
+      KNOWLEDGE_API_KEYS: "hr:hr_key,finance:finance_key,general:general_key"
+      KNOWLEDGE_REVOKED_KEYS: "revoked_key"
+      AUDIT_LOG: /app/logs/audit.jsonl
+    volumes:
+      - ./logs:/app/logs

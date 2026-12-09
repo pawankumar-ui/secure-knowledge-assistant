@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "secure-knowledge": {
+      "command": "python",
+      "args": ["-m", "app.mcp_server"],
+      "env": {
+        "KNOWLEDGE_API_KEYS": "hr:hr_key,finance:finance_key,general:general_key",
+        "KNOWLEDGE_REVOKED_KEYS": "revoked_key",
+        "KNOWLEDGE_API_KEY": "general_key"
+      }
+    }
+  }
+}
